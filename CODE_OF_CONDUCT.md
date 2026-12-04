@@ -13,6 +13,6 @@ In short:
 
 ## Report a problem
 
-If someone breaks this code, tell the maintainers privately by email at REPLACE_ME. We read every report, we keep it private, and we answer within 3 working days.
+If someone breaks this code, tell the maintainers privately by email at hello@laudro.app. We read every report, we keep it private, and we answer within 3 working days.
 
 The maintainers can remove comments, close issues and pull requests, and block people who break this code.
